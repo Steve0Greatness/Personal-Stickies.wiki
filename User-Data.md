@@ -18,23 +18,23 @@
   ]
 }
 ```
-#### user
+___user___  
 This key is the key that contains user data
 
-##### id
+__id__  
 The Scratch User ID of the user.
 
-##### name
+__name__  
 The Username of the user with the case being correct.
 
-#### stickies
+___stickies___  
 An array(list) of all stickies made by the user, each element of this array is an object(dictionary).
 
-##### topic_ID
+__topic_ID__  
 The ID of the topic.
 
-##### topic_NAME
+__topic_NAME__  
 The title of the topic.
 
-##### topic_OWNER
+__topic_OWNER__  
 The Original Poster(OP) of the topic.
