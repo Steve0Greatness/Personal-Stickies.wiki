@@ -1,0 +1,1 @@
+Deploying your own copy of this is pretty easy, just make sure to create a `users_data.json` in the root directory and make it's contents `{}`.
