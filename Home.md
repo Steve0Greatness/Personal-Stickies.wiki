@@ -1,1 +1,1 @@
-Here's documentation for all features of the API.
+Here's documentation for stuff like the API.
